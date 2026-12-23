@@ -1,20 +1,15 @@
-# Cedar10bits Tap
+# cedar10bits/tap
 
-## How do I install packages?
+Homebrew formulae for cedar10bits' tools.
 
-`brew install cedar10bits/tap/<package>`
+| Formula | Description |
+| --- | --- |
+| [zazat](https://github.com/cedar10bits/zazat) | List and search source code definitions with their line ranges |
 
-You can also run `brew tap cedar10bits/tap` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "cedar10bits/tap"
-brew "<formula>"
-cask "<cask>"
+```sh
+brew install cedar10bits/tap/zazat
 ```
 
-## Documentation
-
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+Prebuilt bottles cover macOS 26 or later on Apple silicon and Linux x86_64. Elsewhere
+Homebrew builds from source; on Intel Macs, use the binaries on
+[GitHub Releases](https://github.com/cedar10bits/zazat/releases) instead.
